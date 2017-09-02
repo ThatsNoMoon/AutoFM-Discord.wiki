@@ -23,4 +23,5 @@ Setting up AutoFM's config is fairly well explained in the config file itself, b
 2. Extract all the files inside into their own folder, like `User/Desktop/AutoFM`
 3. Open the `example_config.txt`, and edit it to your liking. Most settings are optional, but you must input the bot token (which you can get by following the directions above). Rename the file to `config.txt` once you are done.
 4. If you did not set a YouTube playlist or a livestream in the config file, you must use the `playlist.txt` file. On each line, add a link to a song you want to add to AutoFM's playlist.
-5. Once you are done configuring AutoFM, double-click `startbot.bat` to use it!
+5. Once you are done configuring AutoFM, double-click `startbot.bat` to start it!
+Make sure to read the guides above if you need to create your bot account or add it to your server.
