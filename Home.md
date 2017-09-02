@@ -15,3 +15,12 @@ You should have a newly created bot account, and AutoFM should be able to log in
 **You must have the `Manage Server` permission to add a bot.**
 ```https://discordapp.com/oauth2/authorize?&client_id=CLIENT_ID_HERE&scope=bot&permissions=0```
 Replace `CLIENT_ID_HERE` with the **Client ID** from your bot's app page. Enter the link into your browser, and select a server!
+
+
+### How do I set up AutoFM?
+Setting up AutoFM's config is fairly well explained in the config file itself, but to set up the bot itself:
+1. Download the latest `AutoFM.zip` from the [releases](https://github.com/ThatsNoMoon/AutoFM-Discord/releases) page, **NOT the source zip**
+2. Extract all the files inside into their own folder, like `User/Desktop/AutoFM`
+3. Open the `example_config.txt`, and edit it to your liking. Most settings are optional, but you must input the bot token (which you can get by following the directions above). Rename the file to `config.txt` once you are done.
+4. If you did not set a YouTube playlist or a livestream in the config file, you must use the `playlist.txt` file. On each line, add a link to a song you want to add to AutoFM's playlist.
+5. Once you are done configuring AutoFM, double-click `startbot.bat` to use it!
