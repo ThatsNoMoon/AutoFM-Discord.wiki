@@ -15,7 +15,10 @@ You should have a newly created bot account, and AutoFM should be able to log in
 **You must have the `Manage Server` permission to add a bot.**
 
 ```https://discordapp.com/oauth2/authorize?&client_id=CLIENT_ID_HERE&scope=bot&permissions=0```
+
 Replace `CLIENT_ID_HERE` with the **Client ID** from your bot's app page. Enter the link into your browser, and select a server to add your bot to!
+
+Optionally, head to the [Discord Permissions Calculator](https://discordapi.com/permissions.html) to customize your permissions.
 
 
 ### How do I set up AutoFM?
